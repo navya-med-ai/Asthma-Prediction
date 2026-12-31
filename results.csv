@@ -1,0 +1,5 @@
+Model,ROC AUC
+LogisticRegression,0.4995748123238163
+naive bayes,0.5185674488463333
+decision tree,0.5150879503469146
+support vector machine,0.5097627507986073
